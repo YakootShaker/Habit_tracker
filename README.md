@@ -39,4 +39,5 @@ lib/
 git clone https://github.com/YakootShaker/Habit_tracker.git
 cd Habit_tracker
 flutter pub get
+flutter run
 ```
