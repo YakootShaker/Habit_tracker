@@ -1,4 +1,4 @@
-![Smart Habit Tracker](docs/cover.png)
+
 
 # Smart Habit Tracker
 
