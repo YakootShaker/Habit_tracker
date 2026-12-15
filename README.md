@@ -21,7 +21,7 @@ Build better habits, one day at a time — a clean, offline-first Flutter app ba
 | Preferences & Cache | `shared_preferences` |
 | REST API | `http` (ZenQuotes) |
 
-
+## Structure
 
 ```text
 lib/
